@@ -82,7 +82,8 @@
   textarea { min-height: 90px; resize: vertical; }
   input:focus, select:focus, textarea:focus { outline: none; border-color: var(--sage); box-shadow: 0 0 0 3px rgba(125,148,128,.2); }
   .attend { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-  .attend input { position: absolute; opacity: 0; pointer-events: none; }
+  .attend { position: relative; }
+  .attend input { position: absolute; left: 0; top: 0; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
   .attend label { margin: 0; min-height: 48px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 14px; background: #fff; color: var(--ink); font-size: 15px; cursor: pointer; }
   .attend input:checked + label { background: var(--sage-d); color: #fff; border-color: var(--sage-d); }
   .attend input:focus-visible + label { outline: 2px solid var(--gold); outline-offset: 2px; }
